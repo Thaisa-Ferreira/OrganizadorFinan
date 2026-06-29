@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Finanzas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    
+<body>
+    <nav class="navbar">
+        <div class="logo">Mis Finanzas</div>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <span>☰</span>
+        </label>
+        <ul>
+            <li><a href="#">Cómo funciona</a></li>
+            <li><a href="#">Inversiones</a></li>
+            <li><a href="#">Educación financiera</a></li>
+        </ul>
+    </nav>
+
+     <div class="contenedor">
+    <!-- Balance Actual -->
+    <header>
+        <h1>Control de Gastos del Hogar</h1>
+        <h2>Saldo Disponible: <span id="saldo">$0.00</span></h2>
+    </header>
+
+    <!-- Resumen -->
+    <div class="resumen">
+        <div class="ingresos">
+            <h4>Sueldo/Ingresos</h4>
+            <p id="total-ingresos">$0.00</p>
+        </div>
+        <div class="gastos">
+            <h4>Gastos Totales</h4>
+            <p id="total-gastos">$0.00</p>
+        </div>
+    </div>
+
+    <!-- Historial -->
+    <h3>Historial de Movimientos</h3>
+    <ul id="lista-transacciones" class="lista"></ul>
+
+    <!-- Formulario -->
+    <h3>Añadir Movimiento</h3>
+    <form id="formulario">
+        <div class="input-grupo">
+            <label for="texto">Descripción (Ej: Alquiler, Super)</label>
+            <input type="text" id="texto" placeholder="Nombre del gasto/ingreso" required>
+        </div>
+        <div class="input-grupo">
+            <label for="tipo">Tipo de Movimiento</label>
+            <select id="tipo" required>
+                <option value="ingreso">Sueldo / Ingreso</option>
+                <option value="gasto">Gasto</option>
+            </select>
+        </div>
+        <div class="input-grupo">
+            <label for="cantidad">Cantidad</label>
+            <input type="number" id="cantidad" placeholder="Cantidad ($)" required>
+        </div>
+        <button class="btn">Agregar</button>
+    </form>
+    </div>
+    <footer
+        <div class="footer-content">
+        <p>&copy; Thaisa Ferreira</p> 
+        </div>
+    </footer>
+  
+</body>
+
+</html>
